@@ -1,5 +1,5 @@
 # Production Multi-Stage Frontend Build & Nginx Static Reverse Proxy
-FROM node:22-alpine AS builder
+FROM node:25-alpine AS builder
 
 WORKDIR /build
 COPY package.json package-lock.json* ./
