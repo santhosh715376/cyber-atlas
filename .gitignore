@@ -1,0 +1,48 @@
+# Environment files
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+frontend/.env.local
+frontend/.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+venv/
+backend/venv/
+.venv/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+*.tsbuildinfo
+
+# Logs, local databases & temp
+*.log
+*.sqlite
+*.sqlite3
+*.db
+
+# Persisted scan & analysis output JSONs
+datasets/scans/*.json
+datasets/analyses/*.json
+datasets/reasoning/*.json
+datasets/reasoning_jobs/*.json
+datasets/graphs/*.json
+datasets/cache/

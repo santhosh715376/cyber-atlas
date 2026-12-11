@@ -1,0 +1,16 @@
+.git
+.env
+backend/.env
+backend/venv
+venv
+__pycache__
+*.pyc
+frontend/node_modules
+frontend/dist
+datasets/scans/*.json
+datasets/analyses/*.json
+datasets/reasoning/*.json
+datasets/reasoning_jobs/*.json
+datasets/graphs/*.json
+datasets/cache
+*.log

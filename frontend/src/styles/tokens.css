@@ -1,0 +1,61 @@
+:root {
+  /* CYBER//ATLAS Core Surface Palette */
+  --ca-carbon: #171816;
+  --ca-graphite: #252623;
+  --ca-ivory: #f1eee6;
+  --ca-paper: #e8e4da;
+
+  /* Purposeful Accent Palette */
+  --ca-vermilion: #f0523a;
+  --ca-ultramarine: #4257d6;
+  --ca-lime: #c8ed69;
+  --ca-muted: #96968e;
+
+  /* Semantic & Surface Tokens */
+  --bg-canvas: var(--ca-ivory);
+  --bg-elevated: var(--ca-paper);
+  --bg-inset: #ded9cd;
+  --bg-dark-canvas: var(--ca-carbon);
+  --bg-dark-surface: var(--ca-graphite);
+
+  --ink-primary: var(--ca-carbon);
+  --ink-secondary: #3f403b;
+  --ink-tertiary: #66675f;
+  --ink-muted: var(--ca-muted);
+  --ink-on-dark: var(--ca-ivory);
+  --ink-on-dark-muted: #a9a89f;
+
+  --rule-hairline: rgba(23, 24, 22, 0.14);
+  --rule-strong: rgba(23, 24, 22, 0.34);
+  --rule-dark-hairline: rgba(241, 238, 230, 0.12);
+  --rule-dark-strong: rgba(241, 238, 230, 0.28);
+
+  --accent-alert: var(--ca-vermilion);
+  --accent-selected: var(--ca-ultramarine);
+  --accent-healthy: var(--ca-lime);
+
+  /* Typography Families */
+  --font-display: "Space Grotesk", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Spacing & Layout Grid */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+
+  --rail-width: 224px;
+  --inspector-width: 360px;
+  --topbar-height: 56px;
+  --statusbar-height: 36px;
+
+  /* Motion Timing */
+  --ease-editorial: cubic-bezier(0.23, 1, 0.32, 1);
+  --dur-fast: 140ms;
+  --dur-med: 240ms;
+}

@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+title: "CYBER//ATLAS"
+message: "If you use CYBER//ATLAS in research or security engineering workflows, please cite it using this metadata."
+type: software
+version: "1.0.0-rc.1"
+license: Apache-2.0
+abstract: >-
+  AI-powered network security intelligence platform that combines Nmap
+  reconnaissance, vulnerability intelligence (NVD 2.0, CISA KEV, FIRST EPSS),
+  evidence-grounded LangGraph multi-agent reasoning with Ollama, NetworkX
+  attack-path analysis, and Neo4j graph visualization.
+repository-code: "https://github.com/santhosh715376/cyber-atlas"
+keywords:
+  - cybersecurity
+  - penetration-testing
+  - attack-path-analysis
+  - network-security
+  - artificial-intelligence
+  - llm
+  - langgraph
+  - neo4j
+  - networkx
+  - nmap
+  - react
+  - fastapi
+  - vulnerability-management
+authors:
+  - alias: "santhosh715376"

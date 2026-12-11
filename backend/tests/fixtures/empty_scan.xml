@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nmaprun scanner="nmap" args="nmap -sT -sV --version-light -T3 --top-ports 100 -n --reason -oX - 192.168.56.240/29" start="1765370200" version="7.95">
+  <runstats>
+    <finished time="1765370203" summary="Nmap done; 0 hosts up scanned in 3.01 seconds" elapsed="3.01" exit="success"/>
+    <hosts up="0" down="0" total="0"/>
+  </runstats>
+</nmaprun>

@@ -1,0 +1,41 @@
+# Isolated Multi-Host Laboratory Environment for CYBER//ATLAS Validation
+# Bindings are restricted strictly to loopback host aliases within 127.0.0.10/31.
+# Usage: docker compose -f docker-compose.lab.yml up -d
+# Cleanup: docker compose -f docker-compose.lab.yml down -v
+
+name: cyberatlas-lab
+
+services:
+  lab-http-nginx:
+    image: nginx:alpine
+    container_name: cyberatlas-lab-http
+    ports:
+      - "127.0.0.10:80:80"
+    networks:
+      - lab_isolated_net
+    mem_limit: 64m
+    cpus: "0.25"
+    restart: "no"
+
+  lab-mysql:
+    image: mysql:8.0
+    container_name: cyberatlas-lab-mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: "${LAB_MYSQL_ROOT_PASSWORD:-lab-nonprod-root-only}"
+      MYSQL_DATABASE: labdb
+      MYSQL_USER: labuser
+      MYSQL_PASSWORD: "${LAB_MYSQL_PASSWORD:-lab-nonprod-user-only}"
+    ports:
+      - "127.0.0.11:3306:3306"
+    networks:
+      - lab_isolated_net
+    mem_limit: 512m
+    cpus: "0.50"
+    restart: "no"
+
+networks:
+  lab_isolated_net:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.29.10.0/29
