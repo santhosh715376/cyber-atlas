@@ -1,7 +1,7 @@
 # Production FastAPI Backend Container
 # Note: Ollama runs on the host GPU/CPU service or optional Compose 'ollama' profile,
 # and host Nmap execution remains modular via mounted/authorized vantage configuration.
-FROM python:3.12-slim
+FROM python:3.13-slim
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1
